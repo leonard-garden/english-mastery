@@ -237,6 +237,83 @@ blockquote p:last-child { margin-bottom: 0; }
 
 img { max-width: 100%; height: auto; border-radius: 6px; }
 
+/* ── Lesson navigation ──────────────────────────────────────────────── */
+
+.lesson-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid #dddad4;
+}
+
+.lesson-nav-prev,
+.lesson-nav-next {
+  flex: 1;
+  min-width: 0;
+}
+
+.lesson-nav-next {
+  text-align: right;
+}
+
+.lesson-nav-btn {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.85rem 1.1rem;
+  background: #fff;
+  border: 1px solid #dddad4;
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  max-width: 100%;
+  transition: border-color 0.15s, box-shadow 0.15s;
+
+  &:hover {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+    text-decoration: none;
+    color: inherit;
+  }
+}
+
+.lesson-nav-btn--next {
+  align-items: flex-end;
+}
+
+.lesson-nav-arrow {
+  font-size: 1rem;
+  color: #2563eb;
+  line-height: 1;
+}
+
+.lesson-nav-label {
+  font-size: 0.73rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #2563eb;
+}
+
+.lesson-nav-title {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #1f1f1f;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 280px;
+}
+
+@media (max-width: 680px) {
+  .lesson-nav { flex-direction: column; gap: 0.75rem; }
+  .lesson-nav-next { text-align: left; }
+  .lesson-nav-btn--next { align-items: flex-start; }
+  .lesson-nav-title { max-width: 100%; }
+}
+
 /* ── Footer ─────────────────────────────────────────────────────────── */
 
 .site-footer {

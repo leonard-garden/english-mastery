@@ -20,6 +20,45 @@
 
   <main class="site-main">
     {{ content }}
+
+    {% if page.order %}
+      {% assign stage_lessons = site.pages | where: "stage", page.stage | sort: "order" %}
+      {% assign prev_lesson = nil %}
+      {% assign next_lesson = nil %}
+      {% assign found_current = false %}
+      {% for lesson in stage_lessons %}
+        {% if found_current and next_lesson == nil %}
+          {% assign next_lesson = lesson %}
+        {% endif %}
+        {% if lesson.url == page.url %}
+          {% assign found_current = true %}
+        {% endif %}
+        {% unless found_current %}
+          {% assign prev_lesson = lesson %}
+        {% endunless %}
+      {% endfor %}
+
+      <nav class="lesson-nav">
+        <div class="lesson-nav-prev">
+          {% if prev_lesson %}
+            <a href="{{ prev_lesson.url | relative_url }}" class="lesson-nav-btn">
+              <span class="lesson-nav-arrow">←</span>
+              <span class="lesson-nav-label">Bài trước</span>
+              <span class="lesson-nav-title">{{ prev_lesson.title }}</span>
+            </a>
+          {% endif %}
+        </div>
+        <div class="lesson-nav-next">
+          {% if next_lesson %}
+            <a href="{{ next_lesson.url | relative_url }}" class="lesson-nav-btn lesson-nav-btn--next">
+              <span class="lesson-nav-label">Bài tiếp theo</span>
+              <span class="lesson-nav-title">{{ next_lesson.title }}</span>
+              <span class="lesson-nav-arrow">→</span>
+            </a>
+          {% endif %}
+        </div>
+      </nav>
+    {% endif %}
   </main>
 
   <footer class="site-footer">
