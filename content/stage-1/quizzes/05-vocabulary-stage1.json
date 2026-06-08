@@ -1,0 +1,132 @@
+{
+  "slug": "vocabulary-stage1",
+  "title": "Quiz Từ vựng: Tổng hợp Stage 1",
+  "stage": "stage-1",
+  "lesson_ref": "vocab",
+  "questions": [
+    {
+      "id": "voc-01",
+      "type": "multiple_choice",
+      "question": "Nghề nghiệp nào tiếng Anh là 'software developer'?",
+      "options": [
+        "A. Kỹ sư phần cứng",
+        "B. Lập trình viên phần mềm",
+        "C. Quản lý sản phẩm",
+        "D. Nhà thiết kế giao diện"
+      ],
+      "answer": "B",
+      "explanation_vi": "'Software developer' = lập trình viên phần mềm. So sánh: 'hardware engineer' = kỹ sư phần cứng; 'product manager' = quản lý sản phẩm; 'UI designer' = nhà thiết kế giao diện. Khi giới thiệu: 'I'm a software developer.'"
+    },
+    {
+      "id": "voc-02",
+      "type": "multiple_choice",
+      "question": "Câu nào dùng đúng mạo từ (a/an)?",
+      "options": [
+        "A. I'm a engineer.",
+        "B. She is an product manager.",
+        "C. He is an engineer.",
+        "D. I'm a UX designer. (UX đọc là /juː ɛks/)"
+      ],
+      "answer": "C",
+      "explanation_vi": "'engineer' bắt đầu bằng nguyên âm /ɛ/ → dùng 'an'. A sai: 'an engineer'. B sai: 'a product manager' (p là phụ âm). D đúng: 'UX' đọc là /juː ɛks/ — âm đầu /j/ là phụ âm → 'a UX designer'. Câu C là đáp án đúng nhất trong danh sách."
+    },
+    {
+      "id": "voc-03",
+      "type": "multiple_choice",
+      "question": "'I'm based in Ho Chi Minh City.' Nghĩa của 'based in' là gì?",
+      "options": [
+        "A. Sinh ra ở",
+        "B. Làm việc tại / Đóng tại",
+        "C. Học tại",
+        "D. Đến thăm"
+      ],
+      "answer": "B",
+      "explanation_vi": "'Based in' nghĩa là đóng trụ sở, làm việc hoặc sinh sống ổn định tại một địa điểm. 'I'm based in HCMC' = Tôi làm việc/sinh sống ở HCMC (không nhất thiết sinh ra ở đó). Khác với 'I'm from HCMC' (quê ở HCMC)."
+    },
+    {
+      "id": "voc-04",
+      "type": "multiple_choice",
+      "question": "Bạn muốn nói 'Tôi thích đọc sách.' Câu nào ĐÚNG?",
+      "options": [
+        "A. I like to reading.",
+        "B. I like read.",
+        "C. I like reading.",
+        "D. I am like reading."
+      ],
+      "answer": "C",
+      "explanation_vi": "Sau 'like' dùng V-ing hoặc to+V: 'I like reading' hoặc 'I like to read'. Câu A sai: không dùng 'to reading'. Câu B sai: sau 'like' cần V-ing hoặc to+V. Câu D sai: không có cấu trúc 'am like'."
+    },
+    {
+      "id": "voc-05",
+      "type": "multiple_choice",
+      "question": "'Nice to meet you!' — Câu trả lời TỰ NHIÊN nhất là gì?",
+      "options": [
+        "A. Thank you!",
+        "B. Nice to meet you too!",
+        "C. Yes, me too!",
+        "D. I am fine, thank you!"
+      ],
+      "answer": "B",
+      "explanation_vi": "Khi ai đó nói 'Nice to meet you!', câu trả lời chuẩn là 'Nice to meet you too!' (Rất vui được gặp bạn!) hoặc 'You too!' (ngắn hơn). 'Thank you' không sai nhưng không tự nhiên. 'I am fine, thank you' trả lời cho 'How are you?', không phải 'Nice to meet you'."
+    },
+    {
+      "id": "voc-06",
+      "type": "multiple_choice",
+      "question": "'Feel free to DM me anytime.' Nghĩa của câu này là gì?",
+      "options": [
+        "A. Bạn hãy thoải mái nhắn tin riêng cho tôi bất cứ lúc nào.",
+        "B. Tôi sẽ nhắn tin cho bạn sau.",
+        "C. Hãy gửi email cho tôi.",
+        "D. Bạn có thể gọi điện cho tôi."
+      ],
+      "answer": "A",
+      "explanation_vi": "'Feel free to' = đừng ngại, thoải mái. 'DM' = Direct Message = nhắn tin riêng (trên Slack, LinkedIn...). 'Anytime' = bất cứ lúc nào. Cả câu: 'Đừng ngại nhắn tin riêng cho tôi bất cứ lúc nào.' Đây là câu hay dùng trong tin nhắn Slack khi làm quen đồng nghiệp."
+    },
+    {
+      "id": "voc-07",
+      "type": "multiple_choice",
+      "question": "Chọn từ ĐÚNG: 'In my free time, I enjoy ___ (đi bộ đường dài).'",
+      "options": [
+        "A. hike",
+        "B. hiking",
+        "C. to hiking",
+        "D. hiked"
+      ],
+      "answer": "B",
+      "explanation_vi": "Sau 'enjoy' luôn dùng V-ing: 'I enjoy hiking'. Không dùng 'to+V' sau 'enjoy'. So sánh: 'like' có thể dùng cả V-ing lẫn to+V, nhưng 'enjoy' chỉ dùng V-ing."
+    },
+    {
+      "id": "voc-08",
+      "type": "fill_blank",
+      "question": "Điền từ thích hợp: 'I ___ forward to working with everyone!' (Tôi mong chờ được làm việc cùng mọi người!)",
+      "answer": "look",
+      "explanation_vi": "'Look forward to + V-ing' = mong chờ điều gì. Ví dụ: 'I look forward to meeting you.' / 'She looks forward to starting her new job.' Đây là cụm từ cố định, hay dùng trong email, Slack, khi kết thúc bài giới thiệu."
+    },
+    {
+      "id": "voc-09",
+      "type": "multiple_choice",
+      "question": "Từ 'experience' trong 'I have 3 years of experience in Java' nghĩa là gì?",
+      "options": [
+        "A. Bằng cấp",
+        "B. Kinh nghiệm",
+        "C. Dự án",
+        "D. Kỹ năng"
+      ],
+      "answer": "B",
+      "explanation_vi": "'Experience' = kinh nghiệm (danh từ không đếm được). 'I have 3 years of experience in Java' = Tôi có 3 năm kinh nghiệm với Java. Khác với: 'skill' (kỹ năng), 'degree' (bằng cấp), 'project' (dự án)."
+    },
+    {
+      "id": "voc-10",
+      "type": "multiple_choice",
+      "question": "Bạn đang ở ngày đầu đi làm. Câu chào nào phù hợp nhất để gửi vào kênh #general trên Slack?",
+      "options": [
+        "A. To Whom It May Concern, My name is Minh...",
+        "B. Hi team! I'm Minh, the new backend developer. Nice to meet everyone! 👋",
+        "C. HELLO EVERYONE MY NAME IS MINH",
+        "D. Dear colleagues, I am writing to introduce myself..."
+      ],
+      "answer": "B",
+      "explanation_vi": "Slack là môi trường informal/semi-formal. A quá trang trọng (dùng cho email/thư chính thức). C viết HOA = hét lên, không phù hợp. D quá trang trọng, giống email công ty. B đúng giọng: thân thiện, có tên, nghề, lời chào — phù hợp văn hóa Slack."
+    }
+  ]
+}

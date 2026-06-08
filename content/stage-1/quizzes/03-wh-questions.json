@@ -1,0 +1,126 @@
+{
+  "slug": "wh-questions",
+  "title": "Quiz: Câu hỏi Wh- (What / Where / Who / How / When)",
+  "stage": "stage-1",
+  "lesson_ref": "wh-questions",
+  "questions": [
+    {
+      "id": "wh-01",
+      "type": "multiple_choice",
+      "question": "___ is your name?",
+      "options": [
+        "A. Where",
+        "B. What",
+        "C. Who",
+        "D. How"
+      ],
+      "answer": "B",
+      "explanation_vi": "Hỏi tên → dùng 'What': 'What is your name?' Không dùng 'Who' (hỏi về người) hay 'Where' (hỏi về địa điểm). Câu hỏi thông dụng hơn: 'What's your name?' (rút gọn)."
+    },
+    {
+      "id": "wh-02",
+      "type": "multiple_choice",
+      "question": "___ are you from?",
+      "options": [
+        "A. What",
+        "B. Who",
+        "C. Where",
+        "D. When"
+      ],
+      "answer": "C",
+      "explanation_vi": "Hỏi xuất xứ, quê quán → dùng 'Where': 'Where are you from?' Câu trả lời: 'I'm from Da Nang.' Lưu ý: to be đứng trước chủ ngữ trong câu hỏi."
+    },
+    {
+      "id": "wh-03",
+      "type": "multiple_choice",
+      "question": "___ do you do? — I'm a software developer.",
+      "options": [
+        "A. Where",
+        "B. Who",
+        "C. What",
+        "D. When"
+      ],
+      "answer": "C",
+      "explanation_vi": "'What do you do?' là câu hỏi chuẩn về nghề nghiệp trong tiếng Anh. Trả lời: 'I'm a developer' hoặc 'I work as a developer'. Không hỏi 'What is your job?' cũng được nhưng 'What do you do?' tự nhiên hơn."
+    },
+    {
+      "id": "wh-04",
+      "type": "multiple_choice",
+      "question": "___ is your team lead? — Her name is Lan.",
+      "options": [
+        "A. Where",
+        "B. What",
+        "C. When",
+        "D. Who"
+      ],
+      "answer": "D",
+      "explanation_vi": "Hỏi về người → dùng 'Who': 'Who is your team lead?' Câu trả lời nêu tên người. So sánh: 'What is your team lead?' sẽ hỏi về đặc điểm/vai trò, không phải tên người."
+    },
+    {
+      "id": "wh-05",
+      "type": "multiple_choice",
+      "question": "Câu hỏi nào ĐÚNG ngữ pháp?",
+      "options": [
+        "A. Where you work?",
+        "B. What does she works?",
+        "C. Where do you work?",
+        "D. Who does is your manager?"
+      ],
+      "answer": "C",
+      "explanation_vi": "A sai: thiếu trợ động từ 'do' → 'Where DO you work?' B sai: sau 'does' không thêm -s → 'What does she DO?' D sai: thừa 'does' → 'Who IS your manager?' C đúng: Wh- + do + S + V nguyên thể."
+    },
+    {
+      "id": "wh-06",
+      "type": "multiple_choice",
+      "question": "___ do you start work? — I start at 9 AM.",
+      "options": [
+        "A. Where",
+        "B. Who",
+        "C. What",
+        "D. When"
+      ],
+      "answer": "D",
+      "explanation_vi": "Hỏi về thời gian → dùng 'When': 'When do you start work?' Câu trả lời: 'I start at 9 AM.' Các giới từ thời gian: at (giờ cụ thể), on (ngày cụ thể), in (tháng/năm)."
+    },
+    {
+      "id": "wh-07",
+      "type": "fill_blank",
+      "question": "Viết câu hỏi cho câu trả lời: 'I work at ABC Software in Ho Chi Minh City.' → '___ do you work?'",
+      "answer": "Where",
+      "explanation_vi": "Câu trả lời nêu địa điểm (ABC Software, Ho Chi Minh City) → câu hỏi dùng 'Where'. Cấu trúc: 'Where do you work?' — hỏi nơi làm việc."
+    },
+    {
+      "id": "wh-08",
+      "type": "multiple_choice",
+      "question": "Are you a new developer here? — ___",
+      "options": [
+        "A. Yes, I do.",
+        "B. Yes, I am.",
+        "C. Yes, I work.",
+        "D. Yes, I does."
+      ],
+      "answer": "B",
+      "explanation_vi": "Câu hỏi dùng 'Are' (to be) → câu trả lời ngắn: 'Yes, I am.' hoặc 'No, I'm not.' Không dùng 'Yes, I do' — dạng này chỉ dùng khi câu hỏi dùng 'do/does'."
+    },
+    {
+      "id": "wh-09",
+      "type": "multiple_choice",
+      "question": "Sắp xếp các từ thành câu hỏi đúng: 'does / your / team / What / use / language'",
+      "options": [
+        "A. What does use your team language?",
+        "B. What language does your team use?",
+        "C. What your team does use language?",
+        "D. What language your team does use?"
+      ],
+      "answer": "B",
+      "explanation_vi": "Cấu trúc: Wh-word + trợ động từ + S + V nguyên thể. 'What language' là cụm Wh- → đứng đầu. 'does' đứng trước chủ ngữ 'your team'. Động từ 'use' ở cuối. Đúng: 'What language does your team use?'"
+    },
+    {
+      "id": "wh-10",
+      "type": "fill_blank",
+      "question": "___ does she do? — She's a product designer at a startup.",
+      "answer": "What",
+      "explanation_vi": "Câu trả lời nêu nghề nghiệp → câu hỏi dùng 'What'. 'What does she do?' = Cô ấy làm nghề gì? Đây là câu hỏi về job/occupation phổ biến nhất trong tiếng Anh."
+    }
+  ]
+}

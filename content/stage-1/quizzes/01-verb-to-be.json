@@ -1,0 +1,126 @@
+{
+  "slug": "verb-to-be",
+  "title": "Quiz: Verb To Be (am / is / are)",
+  "stage": "stage-1",
+  "lesson_ref": "verb-to-be",
+  "questions": [
+    {
+      "id": "vtb-01",
+      "type": "multiple_choice",
+      "question": "My name ___ Minh. I ___ a backend developer.",
+      "options": [
+        "A. is / am",
+        "B. am / is",
+        "C. are / am",
+        "D. is / are"
+      ],
+      "answer": "A",
+      "explanation_vi": "Với chủ ngữ 'My name' (= it) ta dùng 'is'. Với chủ ngữ 'I' ta dùng 'am'. Đây là quy tắc cơ bản: I→am, he/she/it→is, you/we/they→are."
+    },
+    {
+      "id": "vtb-02",
+      "type": "multiple_choice",
+      "question": "She ___ our team lead. She ___ from the Hanoi office.",
+      "options": [
+        "A. are / are",
+        "B. is / is",
+        "C. am / is",
+        "D. is / are"
+      ],
+      "answer": "B",
+      "explanation_vi": "'She' là ngôi thứ ba số ít → dùng 'is' cho cả hai chỗ trống. Lỗi thường gặp: nhầm 'she are' do ảnh hưởng từ 'they are'."
+    },
+    {
+      "id": "vtb-03",
+      "type": "multiple_choice",
+      "question": "We ___ on the same backend team. They ___ on the frontend team.",
+      "options": [
+        "A. is / are",
+        "B. are / is",
+        "C. are / are",
+        "D. am / are"
+      ],
+      "answer": "C",
+      "explanation_vi": "'We' và 'They' đều là số nhiều → đều dùng 'are'. Quy tắc: you/we/they → are."
+    },
+    {
+      "id": "vtb-04",
+      "type": "multiple_choice",
+      "question": "___ you the new developer? — Yes, I ___.",
+      "options": [
+        "A. Are / am",
+        "B. Is / am",
+        "C. Are / are",
+        "D. Am / am"
+      ],
+      "answer": "A",
+      "explanation_vi": "Câu hỏi với 'you' → dùng 'Are'. Câu trả lời ngắn với 'I' → 'Yes, I am.' Không nói 'Yes, I do' vì đây là câu hỏi với to be, không phải động từ thường."
+    },
+    {
+      "id": "vtb-05",
+      "type": "multiple_choice",
+      "question": "It ___ a difficult bug. We ___ not sure how to fix it.",
+      "options": [
+        "A. is / are",
+        "B. are / is",
+        "C. is / is",
+        "D. am / are"
+      ],
+      "answer": "A",
+      "explanation_vi": "'It' (số ít, chỉ đồ vật/khái niệm) → 'is'. 'We' → 'are'. Câu phủ định: We are not = We aren't."
+    },
+    {
+      "id": "vtb-06",
+      "type": "fill_blank",
+      "question": "Hi! I ___ Linh. I ___ not from here — I ___ from Da Nang.",
+      "answer": "am / am / am",
+      "explanation_vi": "Chủ ngữ 'I' → luôn dùng 'am'. Cả ba chỗ trống đều có chủ ngữ 'I' nên đều là 'am'. Câu phủ định: 'I am not' (không rút gọn thành 'I amn't' — dạng này không tồn tại trong tiếng Anh)."
+    },
+    {
+      "id": "vtb-07",
+      "type": "multiple_choice",
+      "question": "Câu nào SAI ngữ pháp?",
+      "options": [
+        "A. She is a software engineer.",
+        "B. They are on the same team.",
+        "C. He are our manager.",
+        "D. I am a developer."
+      ],
+      "answer": "C",
+      "explanation_vi": "Câu C sai: 'He' là ngôi thứ ba số ít → phải dùng 'is', không dùng 'are'. Đúng là: 'He IS our manager.' Đây là lỗi rất phổ biến của người học tiếng Anh."
+    },
+    {
+      "id": "vtb-08",
+      "type": "multiple_choice",
+      "question": "___ she on your team? — No, she ___.",
+      "options": [
+        "A. Is / isn't",
+        "B. Are / isn't",
+        "C. Is / aren't",
+        "D. Does / doesn't"
+      ],
+      "answer": "A",
+      "explanation_vi": "Câu hỏi với 'she' → 'Is she...?'. Câu trả lời phủ định ngắn: 'No, she isn't.' (= she is not). Không dùng 'doesn't' vì đây là câu với to be, không phải động từ thường."
+    },
+    {
+      "id": "vtb-09",
+      "type": "multiple_choice",
+      "question": "Tom and Lan ___ backend developers. Tom ___ the team lead.",
+      "options": [
+        "A. are / is",
+        "B. is / is",
+        "C. are / are",
+        "D. is / are"
+      ],
+      "answer": "A",
+      "explanation_vi": "'Tom and Lan' = hai người = số nhiều → 'are'. 'Tom' một mình = số ít → 'is'. Khi nối hai chủ ngữ bằng 'and', động từ dùng số nhiều."
+    },
+    {
+      "id": "vtb-10",
+      "type": "fill_blank",
+      "question": "Dịch sang tiếng Anh: 'Đây có phải là ngày đầu tiên của bạn không?' → '___ this your first day?'",
+      "answer": "Is",
+      "explanation_vi": "'This' là ngôi thứ ba số ít (= it) → dùng 'Is'. Câu hỏi với to be: đảo to be lên trước chủ ngữ. Câu trả lời: 'Yes, it is.' hoặc 'No, it isn't.'"
+    }
+  ]
+}

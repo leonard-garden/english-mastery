@@ -1,0 +1,5 @@
+
+# tool state
+**/.omc/
+.idea/
+.DS_Store

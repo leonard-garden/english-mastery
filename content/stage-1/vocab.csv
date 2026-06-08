@@ -1,0 +1,132 @@
+slug,word,ipa,meaning_vi,example_en,example_vi,topic
+name,name,/neɪm/,tên,"What's your name? My name is Minh.","Tên bạn là gì? Tên tôi là Minh.",introduce-yourself
+job,job,/dʒɒb/,công việc / nghề nghiệp,"What's your job? I'm a developer.","Nghề của bạn là gì? Tôi là lập trình viên.",introduce-yourself
+hometown,hometown,/ˈhoʊmtaʊn/,quê nhà,"My hometown is Da Nang.","Quê tôi là Đà Nẵng.",introduce-yourself
+hobby,hobby,/ˈhɒbi/,sở thích,"My hobby is reading tech blogs.","Sở thích của tôi là đọc blog công nghệ.",introduce-yourself
+introduce,introduce,/ˌɪntrəˈdjuːs/,giới thiệu,"Let me introduce myself. I'm Linh.","Để tôi tự giới thiệu. Tôi là Linh.",introduce-yourself
+experience,experience,/ɪkˈspɪəriəns/,kinh nghiệm,"I have 2 years of experience in Java.","Tôi có 2 năm kinh nghiệm với Java.",introduce-yourself
+background,background,/ˈbækɡraʊnd/,nền tảng / xuất thân,"My background is in computer science.","Nền tảng của tôi là khoa học máy tính.",introduce-yourself
+colleague,colleague,/ˈkɒliːɡ/,đồng nghiệp,"My colleagues are all friendly.","Các đồng nghiệp của tôi đều thân thiện.",introduce-yourself
+team,team,/tiːm/,nhóm,"I'm on the backend team.","Tôi ở trong nhóm backend.",introduce-yourself
+company,company,/ˈkʌmpəni/,công ty,"I work at a software company.","Tôi làm việc tại một công ty phần mềm.",introduce-yourself
+office,office,/ˈɒfɪs/,văn phòng,"The office is in District 1.","Văn phòng ở Quận 1.",introduce-yourself
+live,live,/lɪv/,sống / sinh sống,"I live in Ho Chi Minh City.","Tôi sống ở Thành phố Hồ Chí Minh.",introduce-yourself
+work,work,/wɜːk/,làm việc,"I work as a backend developer.","Tôi làm việc là lập trình viên backend.",introduce-yourself
+join,join,/dʒɔɪn/,gia nhập,"I'm joining the team today.","Tôi gia nhập nhóm hôm nay.",introduce-yourself
+based,based in,/beɪst ɪn/,đóng ở / sinh sống ổn định tại,"I'm based in Hanoi.","Tôi đang sinh sống/làm việc ở Hà Nội.",introduce-yourself
+new,new,/njuː/,mới,"I'm the new developer on this team.","Tôi là lập trình viên mới của nhóm này.",introduce-yourself
+meet,meet,/miːt/,gặp gỡ,"Nice to meet you!","Rất vui được gặp bạn!",introduce-yourself
+speak,speak,/spiːk/,nói (ngôn ngữ),"I speak English and Vietnamese.","Tôi nói tiếng Anh và tiếng Việt.",introduce-yourself
+language,language,/ˈlæŋɡwɪdʒ/,ngôn ngữ,"What programming language do you use?","Bạn dùng ngôn ngữ lập trình nào?",introduce-yourself
+profile,profile,/ˈproʊfaɪl/,hồ sơ cá nhân,"Check my profile on LinkedIn.","Xem hồ sơ của tôi trên LinkedIn.",introduce-yourself
+bio,bio,/ˈbaɪoʊ/,tiểu sử ngắn,"Read her bio on the team page.","Đọc tiểu sử của cô ấy trên trang team.",introduce-yourself
+nationality,nationality,/ˌnæʃəˈnælɪti/,quốc tịch,"My nationality is Vietnamese.","Quốc tịch của tôi là Việt Nam.",introduce-yourself
+currently,currently,/ˈkʌrəntli/,hiện tại,"I'm currently working on the payment module.","Tôi hiện đang làm việc trên module thanh toán.",introduce-yourself
+start,start,/stɑːt/,bắt đầu,"I start work at 9 AM.","Tôi bắt đầu làm việc lúc 9 giờ sáng.",introduce-yourself
+excited,excited,/ɪkˈsaɪtɪd/,hào hứng / vui mừng,"I'm excited to join this team.","Tôi rất hào hứng khi gia nhập nhóm này.",introduce-yourself
+developer,developer,/dɪˈvɛləpər/,lập trình viên,"I'm a backend developer.","Tôi là lập trình viên backend.",jobs-it
+engineer,engineer,/ˌɛndʒɪˈnɪər/,kỹ sư,"She is a software engineer.","Cô ấy là kỹ sư phần mềm.",jobs-it
+designer,designer,/dɪˈzaɪnər/,nhà thiết kế,"Our designer uses Figma.","Nhà thiết kế của chúng tôi dùng Figma.",jobs-it
+manager,manager,/ˈmænɪdʒər/,quản lý,"The product manager sets the priorities.","Quản lý sản phẩm đặt ra các ưu tiên.",jobs-it
+backend,backend,/ˈbækɛnd/,backend (phía máy chủ),"I work on the backend team.","Tôi làm việc ở nhóm backend.",jobs-it
+frontend,frontend,/ˈfrʌntɛnd/,frontend (phía người dùng),"She writes frontend code in React.","Cô ấy viết code frontend bằng React.",jobs-it
+fullstack,fullstack,/ˈfʊlstæk/,fullstack (cả backend và frontend),"He's a fullstack developer.","Anh ấy là lập trình viên fullstack.",jobs-it
+software,software,/ˈsɒftweər/,phần mềm,"I work in software development.","Tôi làm trong lĩnh vực phát triển phần mềm.",jobs-it
+code,code,/koʊd/,viết code / mã lập trình,"I write code every day.","Tôi viết code mỗi ngày.",jobs-it
+test,test,/tɛst/,kiểm thử,"She tests the new features.","Cô ấy kiểm thử các tính năng mới.",jobs-it
+deploy,deploy,/dɪˈplɔɪ/,triển khai (lên server),"We deploy every Friday.","Chúng tôi triển khai mỗi thứ Sáu.",jobs-it
+review,review,/rɪˈvjuː/,xem xét / đánh giá / review code,"I review pull requests in the morning.","Tôi review pull request vào buổi sáng.",jobs-it
+bug,bug,/bʌɡ/,lỗi (trong phần mềm),"There is a bug in the payment module.","Có một lỗi trong module thanh toán.",jobs-it
+feature,feature,/ˈfiːtʃər/,tính năng,"We're building a new feature this sprint.","Chúng tôi đang xây dựng một tính năng mới trong sprint này.",jobs-it
+sprint,sprint,/sprɪnt/,sprint (chu kỳ làm việc Agile),"This sprint ends on Friday.","Sprint này kết thúc vào thứ Sáu.",jobs-it
+standup,standup,/ˈstændʌp/,họp standup (họp đứng ngắn hằng ngày),"We have standup at 9:30 every morning.","Chúng tôi có standup lúc 9:30 mỗi sáng.",jobs-it
+ticket,ticket,/ˈtɪkɪt/,ticket (nhiệm vụ trong Jira/Trello),"I'm working on ticket #123.","Tôi đang làm ticket #123.",jobs-it
+commit,commit,/kəˈmɪt/,commit (lưu thay đổi code vào Git),"I commit my code before lunch.","Tôi commit code trước bữa trưa.",jobs-it
+repository,repository,/rɪˈpɒzɪtəri/,kho code (Git repository),"The code is in the main repository.","Code nằm trong kho code chính.",jobs-it
+branch,branch,/brɑːntʃ/,nhánh (trong Git),"I created a new branch for this feature.","Tôi tạo một nhánh mới cho tính năng này.",jobs-it
+merge,merge,/mɜːdʒ/,hợp nhất code,"We merge the branch after review.","Chúng tôi merge nhánh sau khi review xong.",jobs-it
+deadline,deadline,/ˈdɛdlaɪn/,hạn chót,"The deadline is next Monday.","Hạn chót là thứ Hai tuần tới.",jobs-it
+project,project,/ˈprɒdʒɛkt/,dự án,"I'm working on three projects.","Tôi đang làm ba dự án.",jobs-it
+server,server,/ˈsɜːvər/,máy chủ,"The server is down today.","Máy chủ bị lỗi hôm nay.",jobs-it
+database,database,/ˈdeɪtəbeɪs/,cơ sở dữ liệu,"We use PostgreSQL as our database.","Chúng tôi dùng PostgreSQL làm cơ sở dữ liệu.",jobs-it
+API,API,/ˌeɪ piː ˈaɪ/,API (giao diện lập trình ứng dụng),"I'm building a REST API.","Tôi đang xây dựng một REST API.",jobs-it
+meeting,meeting,/ˈmiːtɪŋ/,cuộc họp,"We have a team meeting every Monday.","Chúng tôi có cuộc họp nhóm mỗi thứ Hai.",jobs-it
+team-lead,team lead,/tiːm liːd/,trưởng nhóm,"Who is your team lead?","Trưởng nhóm của bạn là ai?",jobs-it
+QA,QA engineer,/ˌkjuː ˈeɪ ˌɛndʒɪˈnɪər/,kỹ sư kiểm thử chất lượng,"Our QA engineer tests every release.","Kỹ sư QA của chúng tôi kiểm thử mỗi lần phát hành.",jobs-it
+pull-request,pull request,/pʊl rɪˈkwɛst/,pull request (đề xuất hợp nhất code),"Please review my pull request.","Vui lòng review pull request của tôi.",jobs-it
+product,product,/ˈprɒdʌkt/,sản phẩm,"We launched a new product last month.","Chúng tôi ra mắt sản phẩm mới tháng trước.",jobs-it
+task,task,/tɑːsk/,nhiệm vụ,"I have three tasks to finish today.","Tôi có ba nhiệm vụ cần hoàn thành hôm nay.",jobs-it
+automation,automation,/ˌɔːtəˈmeɪʃən/,tự động hóa,"She writes automation test scripts.","Cô ấy viết script kiểm thử tự động.",jobs-it
+reading,reading,/ˈriːdɪŋ/,đọc sách,"I like reading tech blogs.","Tôi thích đọc blog công nghệ.",hobbies
+gaming,gaming,/ˈɡeɪmɪŋ/,chơi game,"I enjoy gaming on weekends.","Tôi thích chơi game vào cuối tuần.",hobbies
+cooking,cooking,/ˈkʊkɪŋ/,nấu ăn,"She loves cooking Vietnamese food.","Cô ấy rất thích nấu ăn Việt Nam.",hobbies
+travelling,travelling,/ˈtrævəlɪŋ/,du lịch,"I enjoy travelling to new places.","Tôi thích du lịch đến những nơi mới.",hobbies
+swimming,swimming,/ˈswɪmɪŋ/,bơi lội,"He goes swimming every morning.","Anh ấy đi bơi mỗi buổi sáng.",hobbies
+running,running,/ˈrʌnɪŋ/,chạy bộ,"I go running on weekends.","Tôi chạy bộ vào cuối tuần.",hobbies
+hiking,hiking,/ˈhaɪkɪŋ/,đi bộ đường dài,"We go hiking once a month.","Chúng tôi đi bộ đường dài một tháng một lần.",hobbies
+cycling,cycling,/ˈsaɪklɪŋ/,đạp xe,"He goes cycling every Sunday.","Anh ấy đạp xe mỗi Chủ Nhật.",hobbies
+photography,photography,/fəˈtɒɡrəfi/,chụp ảnh,"She is into photography.","Cô ấy mê chụp ảnh.",hobbies
+drawing,drawing,/ˈdrɔːɪŋ/,vẽ,"I like drawing in my free time.","Tôi thích vẽ lúc rảnh.",hobbies
+music,music,/ˈmjuːzɪk/,âm nhạc,"I listen to music while coding.","Tôi nghe nhạc khi code.",hobbies
+football,football,/ˈfʊtbɔːl/,bóng đá,"They play football every weekend.","Họ đá bóng mỗi cuối tuần.",hobbies
+yoga,yoga,/ˈjoʊɡə/,yoga,"She does yoga every morning.","Cô ấy tập yoga mỗi buổi sáng.",hobbies
+chess,chess,/tʃɛs/,cờ vua,"I play chess online in my free time.","Tôi chơi cờ vua online lúc rảnh.",hobbies
+movie,movie,/ˈmuːvi/,phim,"I love watching movies on Netflix.","Tôi thích xem phim trên Netflix.",hobbies
+book,book,/bʊk/,sách,"I read a book every week.","Tôi đọc một cuốn sách mỗi tuần.",hobbies
+exercise,exercise,/ˈɛksəsaɪz/,tập thể dục,"I exercise three times a week.","Tôi tập thể dục ba lần một tuần.",hobbies
+podcast,podcast,/ˈpɒdkɑːst/,podcast,"I listen to tech podcasts.","Tôi nghe podcast về công nghệ.",hobbies
+food,food,/fuːd/,ẩm thực / đồ ăn,"I love trying new food.","Tôi thích thử đồ ăn mới.",hobbies
+sport,sport,/spɔːt/,thể thao,"Do you play any sport?","Bạn có chơi môn thể thao nào không?",hobbies
+free-time,free time,/friː taɪm/,thời gian rảnh,"In my free time I like reading.","Trong thời gian rảnh tôi thích đọc sách.",hobbies
+dance,dance,/dɑːns/,nhảy,"She loves dancing on weekends.","Cô ấy thích nhảy vào cuối tuần.",hobbies
+painting,painting,/ˈpeɪntɪŋ/,vẽ tranh,"He enjoys painting as a hobby.","Anh ấy thích vẽ tranh như một sở thích.",hobbies
+sing,sing,/sɪŋ/,hát,"I like singing in the shower.","Tôi thích hát trong khi tắm.",hobbies
+basketball,basketball,/ˈbɑːskɪtbɔːl/,bóng rổ,"We play basketball after work.","Chúng tôi chơi bóng rổ sau giờ làm.",hobbies
+one,one,/wʌn/,một,"I have one question.","Tôi có một câu hỏi.",numbers-time
+two,two,/tuː/,hai,"I work with two developers.","Tôi làm việc với hai lập trình viên.",numbers-time
+three,three,/θriː/,ba,"We have three meetings today.","Chúng tôi có ba cuộc họp hôm nay.",numbers-time
+four,four,/fɔːr/,bốn,"The sprint is four weeks long.","Sprint kéo dài bốn tuần.",numbers-time
+five,five,/faɪv/,năm,"There are five people on our team.","Có năm người trong nhóm của chúng tôi.",numbers-time
+six,six,/sɪks/,sáu,"I work six hours today.","Tôi làm việc sáu giờ hôm nay.",numbers-time
+seven,seven,/ˈsɛvən/,bảy,"I wake up at seven AM.","Tôi thức dậy lúc 7 giờ sáng.",numbers-time
+eight,eight,/eɪt/,tám,"Our team has eight developers.","Nhóm chúng tôi có tám lập trình viên.",numbers-time
+nine,nine,/naɪn/,chín,"Standup starts at nine thirty.","Standup bắt đầu lúc chín giờ ba mươi.",numbers-time
+ten,ten,/tɛn/,mười,"I have ten tasks this sprint.","Tôi có mười nhiệm vụ trong sprint này.",numbers-time
+morning,morning,/ˈmɔːrnɪŋ/,buổi sáng,"I check Slack every morning.","Tôi kiểm tra Slack mỗi buổi sáng.",numbers-time
+afternoon,afternoon,/ˌɑːftərˈnuːn/,buổi chiều,"We have a meeting in the afternoon.","Chúng tôi có cuộc họp vào buổi chiều.",numbers-time
+evening,evening,/ˈiːvnɪŋ/,buổi tối,"I review code in the evening.","Tôi review code vào buổi tối.",numbers-time
+today,today,/təˈdeɪ/,hôm nay,"I start my new job today.","Hôm nay tôi bắt đầu công việc mới.",numbers-time
+week,week,/wiːk/,tuần,"This week I work from the office.","Tuần này tôi làm việc ở văn phòng.",numbers-time
+weekend,weekend,/ˈwiːkɛnd/,cuối tuần,"I relax on weekends.","Tôi nghỉ ngơi vào cuối tuần.",numbers-time
+hour,hour,/aʊər/,giờ (đơn vị),"The meeting is one hour long.","Cuộc họp kéo dài một giờ.",numbers-time
+minute,minute,/ˈmɪnɪt/,phút,"The standup is 15 minutes.","Standup kéo dài 15 phút.",numbers-time
+always,always,/ˈɔːlweɪz/,luôn luôn,"I always push to a branch first.","Tôi luôn push lên branch trước.",numbers-time
+usually,usually,/ˈjuːʒuəli/,thường,"I usually start at 9 AM.","Tôi thường bắt đầu lúc 9 giờ sáng.",numbers-time
+hello,hello,/həˈloʊ/,xin chào,"Hello! I'm Minh, the new developer.","Xin chào! Tôi là Minh, lập trình viên mới.",greetings-first-day
+hi,hi,/haɪ/,chào (thân mật),"Hi everyone! Nice to meet you!","Chào mọi người! Rất vui được gặp các bạn!",greetings-first-day
+goodbye,goodbye,/ˌɡʊdˈbaɪ/,tạm biệt,"Goodbye! See you tomorrow.","Tạm biệt! Hẹn gặp lại ngày mai.",greetings-first-day
+please,please,/pliːz/,làm ơn / vui lòng,"Can you repeat that please?","Bạn có thể nhắc lại không?",greetings-first-day
+thank-you,thank you,/θæŋk juː/,cảm ơn,"Thank you for your help!","Cảm ơn bạn đã giúp đỡ!",greetings-first-day
+sorry,sorry,/ˈsɒri/,xin lỗi,"Sorry I'm late!","Xin lỗi vì tôi đến muộn!",greetings-first-day
+welcome,welcome,/ˈwɛlkəm/,chào mừng / không có gì,"Welcome to the team!","Chào mừng bạn đến với nhóm!",greetings-first-day
+nice,nice,/naɪs/,tốt / hay / dễ chịu,"Nice to meet you!","Rất vui được gặp bạn!",greetings-first-day
+great,great,/ɡreɪt/,tuyệt vời,"Great to have you on the team!","Thật tuyệt khi có bạn trong nhóm!",greetings-first-day
+happy,happy,/ˈhæpi/,vui / vui vẻ,"I'm happy to join this team.","Tôi rất vui khi gia nhập nhóm này.",greetings-first-day
+nervous,nervous,/ˈnɜːrvəs/,hồi hộp / lo lắng,"I'm a bit nervous on my first day.","Tôi hơi hồi hộp vào ngày đầu tiên.",greetings-first-day
+question,question,/ˈkwɛstʃən/,câu hỏi,"Do you have any questions?","Bạn có câu hỏi nào không?",greetings-first-day
+understand,understand,/ˌʌndərˈstænd/,hiểu,"Sorry I don't understand. Can you repeat?","Xin lỗi tôi không hiểu. Bạn có thể nhắc lại không?",greetings-first-day
+repeat,repeat,/rɪˈpiːt/,nhắc lại,"Can you repeat that more slowly?","Bạn có thể nhắc lại chậm hơn không?",greetings-first-day
+slowly,slowly,/ˈsloʊli/,chậm,"Please speak more slowly.","Vui lòng nói chậm hơn.",greetings-first-day
+sure,sure,/ʃʊər/,chắc chắn / tất nhiên rồi,"Sure! I can help you with that.","Tất nhiên rồi! Tôi có thể giúp bạn điều đó.",greetings-first-day
+help,help,/hɛlp/,giúp đỡ,"Let me know if you need help.","Cho tôi biết nếu bạn cần giúp đỡ.",greetings-first-day
+onboarding,onboarding,/ˈɒnbɔːrdɪŋ/,quy trình tiếp nhận nhân viên mới,"The onboarding takes two days.","Quá trình onboarding kéo dài hai ngày.",greetings-first-day
+message,message,/ˈmɛsɪdʒ/,tin nhắn,"I sent a message on Slack.","Tôi đã gửi tin nhắn trên Slack.",greetings-first-day
+channel,channel,/ˈtʃænəl/,kênh (Slack/Teams),"Post your intro in the #general channel.","Đăng bài giới thiệu của bạn trong kênh #general.",greetings-first-day
+DM,DM (direct message),/ˌdaɪˈrɛkt ˈmɛsɪdʒ/,nhắn tin riêng,"Feel free to DM me anytime.","Đừng ngại nhắn tin riêng cho tôi bất cứ lúc nào.",greetings-first-day
+look-forward,look forward to,/lʊk ˈfɔːrwərd tə/,mong đợi / mong chờ,"I look forward to working with you.","Tôi mong được làm việc cùng bạn.",greetings-first-day
+feel-free,feel free to,/fiːl friː tə/,đừng ngại / thoải mái,"Feel free to ask any questions.","Đừng ngại hỏi bất kỳ câu hỏi nào.",greetings-first-day
+presentation,presentation,/ˌprɛzənˈteɪʃən/,bài thuyết trình / buổi giới thiệu,"She gave a great presentation.","Cô ấy có bài thuyết trình rất hay.",greetings-first-day
+ask,ask,/ɑːsk/,hỏi,"Ask me if you need anything.","Hỏi tôi nếu bạn cần gì.",greetings-first-day
+answer,answer,/ˈɑːnsər/,trả lời / câu trả lời,"I don't know the answer.","Tôi không biết câu trả lời.",greetings-first-day
+know,know,/noʊ/,biết / biết được,"Do you know everyone on the team?","Bạn có biết mọi người trong nhóm chưa?",greetings-first-day
+remember,remember,/rɪˈmɛmbər/,nhớ,"I can't remember her name.","Tôi không nhớ tên của cô ấy.",greetings-first-day

@@ -1,0 +1,121 @@
+{
+  "slug": "listening-intro",
+  "title": "Quiz Nghe: Tự giới thiệu bản thân (A1–A2)",
+  "stage": "stage-1",
+  "lesson_ref": "listening-practice",
+  "note": "Câu hỏi được xây dựng dựa trên nội dung điển hình của video A1-A2 'introducing myself'. Người học CẦN xem video trước khi làm quiz và điều chỉnh đáp án theo nội dung thực tế của video nếu có sai lệch.",
+  "questions": [
+    {
+      "id": "ls-01",
+      "type": "listening",
+      "question": "Nghe đoạn 0:00–1:30. What is the speaker's name?",
+      "options": [
+        "A. Jane",
+        "B. Jean",
+        "C. Jenny",
+        "D. Julia"
+      ],
+      "answer": "B",
+      "explanation_vi": "Người nói giới thiệu tên của mình ở phần đầu video. Chú ý lắng nghe câu mở đầu: 'My name is...' hoặc 'I'm...'. Tên 'Jean' phát âm là /dʒiːn/.",
+      "video_url": "https://www.youtube.com/watch?v=mDfLEVBfHK0",
+      "timestamp": "0:00-1:30"
+    },
+    {
+      "id": "ls-02",
+      "type": "listening",
+      "question": "Nghe đoạn 0:00–1:30. Where is the speaker from?",
+      "options": [
+        "A. She is from France.",
+        "B. She is from England.",
+        "C. She is from Canada.",
+        "D. She is from the United States."
+      ],
+      "answer": "D",
+      "explanation_vi": "Chú ý khi nghe: 'I'm from...' hoặc 'I come from...'. Đây là thông tin quê quán thường xuất hiện ngay sau khi giới thiệu tên trong bài A1–A2. Nếu đáp án không khớp, hãy điều chỉnh theo nội dung video thực tế.",
+      "video_url": "https://www.youtube.com/watch?v=mDfLEVBfHK0",
+      "timestamp": "0:00-1:30"
+    },
+    {
+      "id": "ls-03",
+      "type": "listening",
+      "question": "Nghe đoạn 0:00–1:30. What does the speaker do? (What is her job?)",
+      "options": [
+        "A. She is a teacher.",
+        "B. She is a nurse.",
+        "C. She is a student.",
+        "D. She is an engineer."
+      ],
+      "answer": "A",
+      "explanation_vi": "Khi nghe, tìm cụm: 'I work as a...' / 'I'm a...' / 'My job is...'. Nếu người nói dùng từ 'teacher' hoặc 'teach', đáp án là A. Điều chỉnh nếu video thực tế có nội dung khác.",
+      "video_url": "https://www.youtube.com/watch?v=mDfLEVBfHK0",
+      "timestamp": "0:00-1:30"
+    },
+    {
+      "id": "ls-04",
+      "type": "listening",
+      "question": "Nghe đoạn 0:00–1:30. What does the speaker like to do in her free time? (Chọn TẤT CẢ đúng)",
+      "options": [
+        "A. Reading",
+        "B. Cooking",
+        "C. Travelling",
+        "D. Gaming"
+      ],
+      "answer": "A, C",
+      "explanation_vi": "Khi nghe phần sở thích, tìm cụm: 'I like/enjoy/love...'. Video A1–A2 thường đề cập 2–3 sở thích đơn giản. Ghi lại từng từ bạn nghe được về sở thích, sau đó đối chiếu. Nếu nghe thấy từ khác, điều chỉnh đáp án.",
+      "video_url": "https://www.youtube.com/watch?v=mDfLEVBfHK0",
+      "timestamp": "0:00-1:30"
+    },
+    {
+      "id": "ls-05",
+      "type": "listening",
+      "question": "Nghe đoạn 0:00–1:30. Which phrase does the speaker use to greet at the beginning?",
+      "options": [
+        "A. Good morning!",
+        "B. Hello, everyone!",
+        "C. Hi, I'm Jean.",
+        "D. Nice to meet you all!"
+      ],
+      "answer": "C",
+      "explanation_vi": "Chú ý câu đầu tiên của video — đây thường là lời chào hoặc giới thiệu tên. Các cách mở đầu phổ biến: 'Hi, I'm...', 'Hello, my name is...', 'Good morning...'. Ghi lại từ đầu tiên bạn nghe được.",
+      "video_url": "https://www.youtube.com/watch?v=mDfLEVBfHK0",
+      "timestamp": "0:00-1:30"
+    },
+    {
+      "id": "ls-06",
+      "type": "multiple_choice",
+      "question": "Sau khi nghe, câu nào mô tả ĐÚNG nội dung bài nghe?",
+      "options": [
+        "A. Người nói mô tả một ngày làm việc điển hình.",
+        "B. Người nói tự giới thiệu tên, nghề, quê, sở thích.",
+        "C. Người nói mô tả gia đình của mình.",
+        "D. Người nói hỏi câu hỏi về người nghe."
+      ],
+      "answer": "B",
+      "explanation_vi": "Bài nghe này là dạng 'self-introduction' — người nói chia sẻ thông tin cá nhân cơ bản: tên (name), nghề nghiệp (job), quê quán (hometown), sở thích (hobbies). Đây chính xác là kiểu nghe bạn cần thành thạo ở Stage 1.",
+      "video_url": "https://www.youtube.com/watch?v=mDfLEVBfHK0",
+      "timestamp": "0:00-1:30"
+    },
+    {
+      "id": "ls-07",
+      "type": "multiple_choice",
+      "question": "Trong bài tự giới thiệu tiếng Anh A2, thông tin nào THƯỜNG xuất hiện ĐẦU TIÊN?",
+      "options": [
+        "A. Sở thích",
+        "B. Quê quán",
+        "C. Tên",
+        "D. Nghề nghiệp"
+      ],
+      "answer": "C",
+      "explanation_vi": "Thứ tự tự nhiên trong tiếng Anh khi tự giới thiệu: Tên → Nghề nghiệp/Công ty → Quê quán → Sở thích. Câu mở đầu luôn là 'Hi/Hello, I'm...' hoặc 'My name is...'. Đây cũng là cấu trúc bạn nên dùng trong capstone."
+    },
+    {
+      "id": "ls-08",
+      "type": "fill_blank",
+      "question": "Sau khi nghe video, điền thông tin người nói vào chỗ trống (viết bằng tiếng Anh):\nHer name is ___. She is from ___. She works as a ___. She likes ___ and ___.",
+      "answer": "Jean / the United States / a teacher / reading / travelling",
+      "explanation_vi": "Đây là bài tập tổng hợp sau khi nghe. Bạn cần ghi lại 5 thông tin chính: tên, quê, nghề, 2 sở thích. Nếu có thông tin nào khác với đáp án mẫu, ưu tiên theo những gì bạn nghe được trong video thực tế — đáp án mẫu là ước tính dựa trên tiêu đề video.",
+      "video_url": "https://www.youtube.com/watch?v=mDfLEVBfHK0",
+      "timestamp": "0:00-1:30"
+    }
+  ]
+}

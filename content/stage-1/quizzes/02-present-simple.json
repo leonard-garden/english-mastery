@@ -1,0 +1,126 @@
+{
+  "slug": "present-simple",
+  "title": "Quiz: Hiện tại đơn (Present Simple)",
+  "stage": "stage-1",
+  "lesson_ref": "present-simple",
+  "questions": [
+    {
+      "id": "ps-01",
+      "type": "multiple_choice",
+      "question": "She ___ Java for all backend services.",
+      "options": [
+        "A. use",
+        "B. uses",
+        "C. is use",
+        "D. using"
+      ],
+      "answer": "B",
+      "explanation_vi": "Chủ ngữ 'She' là ngôi thứ ba số ít → động từ phải thêm -s/-es. 'use' → 'uses'. Lỗi thường gặp: quên thêm -s khi nói về he/she/it."
+    },
+    {
+      "id": "ps-02",
+      "type": "multiple_choice",
+      "question": "We ___ a sprint review every two weeks.",
+      "options": [
+        "A. has",
+        "B. is have",
+        "C. have",
+        "D. haves"
+      ],
+      "answer": "C",
+      "explanation_vi": "Chủ ngữ 'We' → không thêm -s. Dùng 'have' (nguyên thể). Lưu ý: 'have' bất quy tắc → he/she/it dùng 'has', không phải 'haves'."
+    },
+    {
+      "id": "ps-03",
+      "type": "multiple_choice",
+      "question": "He ___ like long meetings. He always ___ them early.",
+      "options": [
+        "A. don't / finish",
+        "B. doesn't / finishes",
+        "C. doesn't / finish",
+        "D. don't / finishes"
+      ],
+      "answer": "B",
+      "explanation_vi": "'He' → dùng 'doesn't' (không dùng 'don't'). Sau 'doesn't' động từ giữ nguyên thể: 'finish'. Nhưng câu khẳng định 'He always finishes them' → cần thêm -es. Câu thứ hai không có 'doesn't' nên 'He always finishes' (he + finish + es)."
+    },
+    {
+      "id": "ps-04",
+      "type": "multiple_choice",
+      "question": "___ you work in the backend team? — Yes, I ___.",
+      "options": [
+        "A. Does / do",
+        "B. Do / am",
+        "C. Do / do",
+        "D. Are / am"
+      ],
+      "answer": "C",
+      "explanation_vi": "Câu hỏi với 'you' + động từ thường → dùng 'Do'. Câu trả lời ngắn: 'Yes, I do.' Không nói 'Yes, I am' vì đây là câu hỏi với động từ thường, không phải to be."
+    },
+    {
+      "id": "ps-05",
+      "type": "multiple_choice",
+      "question": "___ she speak English at work?",
+      "options": [
+        "A. Do",
+        "B. Does",
+        "C. Is",
+        "D. Has"
+      ],
+      "answer": "B",
+      "explanation_vi": "Câu hỏi với 'she' + động từ thường → dùng 'Does'. Sau 'Does', động từ giữ nguyên thể 'speak' (không thêm -s). Lỗi hay gặp: 'Does she speaks' → sai."
+    },
+    {
+      "id": "ps-06",
+      "type": "fill_blank",
+      "question": "The team ___ (meet) every Monday at 10 AM for the sprint planning.",
+      "answer": "meets",
+      "explanation_vi": "'The team' = ngôi thứ ba số ít (it) → thêm -s. 'meet' → 'meets'. Lưu ý: 'The team' dù là một nhóm người vẫn được coi là số ít trong ngữ pháp American/British English hiện đại (formal)."
+    },
+    {
+      "id": "ps-07",
+      "type": "multiple_choice",
+      "question": "I usually ___ Slack first thing in the morning, then ___ my emails.",
+      "options": [
+        "A. check / checks",
+        "B. check / check",
+        "C. checks / check",
+        "D. checks / checks"
+      ],
+      "answer": "B",
+      "explanation_vi": "Chủ ngữ 'I' → không thêm -s cho cả hai động từ: 'check' và 'check'. Trạng từ 'usually' đặt trước động từ chính là đúng vị trí."
+    },
+    {
+      "id": "ps-08",
+      "type": "multiple_choice",
+      "question": "Câu nào ĐÚNG ngữ pháp?",
+      "options": [
+        "A. She don't write unit tests.",
+        "B. He doesn't writes frontend code.",
+        "C. They doesn't use that tool.",
+        "D. My manager doesn't like delays."
+      ],
+      "answer": "D",
+      "explanation_vi": "A sai: 'She' → 'doesn't', không phải 'don't'. B sai: sau 'doesn't' không thêm -s → 'doesn't write'. C sai: 'They' → 'don't', không phải 'doesn't'. D đúng: 'My manager' (he/she) → 'doesn't' + động từ nguyên thể 'like'."
+    },
+    {
+      "id": "ps-09",
+      "type": "multiple_choice",
+      "question": "Minh always ___ his code before pushing to the repository.",
+      "options": [
+        "A. review",
+        "B. reviews",
+        "C. is review",
+        "D. reviewed"
+      ],
+      "answer": "B",
+      "explanation_vi": "'Minh' = ngôi thứ ba số ít → 'reviews' (thêm -s). 'always' là trạng từ tần suất, đặt trước động từ chính — đúng vị trí. 'reviewed' là quá khứ đơn, không phù hợp với 'always' diễn tả thói quen."
+    },
+    {
+      "id": "ps-10",
+      "type": "fill_blank",
+      "question": "Dịch sang tiếng Anh: 'Cô ấy không làm việc vào cuối tuần.' → 'She ___ ___ on weekends.'",
+      "answer": "doesn't work",
+      "explanation_vi": "'She' (ngôi thứ ba số ít) → phủ định dùng 'doesn't'. Sau 'doesn't' → động từ nguyên thể 'work' (không thêm -s). Đầy đủ: 'She doesn't work on weekends.'"
+    }
+  ]
+}
