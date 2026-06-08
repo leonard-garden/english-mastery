@@ -1,3 +1,9 @@
+---
+title: "Tài nguyên video"
+parent: "Stage 1"
+nav_order: 98
+---
+
 # Stage 1 — Tài nguyên video & tài liệu miễn phí
 
 **Trình độ mục tiêu:** A2  

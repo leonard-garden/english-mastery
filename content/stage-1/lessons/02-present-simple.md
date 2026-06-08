@@ -4,6 +4,8 @@ stage: stage-1
 type: theory
 order: 2
 title: "Hiện tại đơn (Present Simple)"
+parent: "Stage 1"
+nav_order: 2
 ---
 
 # Hiện tại đơn (Present Simple)

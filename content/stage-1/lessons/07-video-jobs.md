@@ -4,6 +4,8 @@ stage: stage-1
 type: video
 order: 7
 title: "Video: Từ vựng Nghề nghiệp — A2 Vocabulary"
+parent: "Stage 1"
+nav_order: 7
 ---
 
 # Video: Từ vựng Nghề nghiệp (A2)

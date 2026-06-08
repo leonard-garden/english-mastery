@@ -4,6 +4,8 @@ stage: stage-1
 type: theory
 order: 3
 title: "Trật tự câu tiếng Anh: Subject – Verb – Object"
+parent: "Stage 1"
+nav_order: 3
 ---
 
 # Trật tự câu tiếng Anh: Subject – Verb – Object (SVO)

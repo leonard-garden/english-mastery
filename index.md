@@ -1,5 +1,6 @@
 ---
-title: English Mastery
+title: "Trang chủ"
+nav_order: 1
 ---
 
 # English Mastery

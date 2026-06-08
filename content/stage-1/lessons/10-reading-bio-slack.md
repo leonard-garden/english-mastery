@@ -4,6 +4,8 @@ stage: stage-1
 type: exercise
 order: 10
 title: "Đọc: Bio ngắn & Tin nhắn Slack"
+parent: "Stage 1"
+nav_order: 10
 ---
 
 # Đọc: Bio ngắn & Tin nhắn Slack

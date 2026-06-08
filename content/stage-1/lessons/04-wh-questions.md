@@ -4,6 +4,8 @@ stage: stage-1
 type: theory
 order: 4
 title: "Câu hỏi Wh- (What / Where / Who / How / When)"
+parent: "Stage 1"
+nav_order: 4
 ---
 
 # Câu hỏi Wh- (What / Where / Who / How / When)

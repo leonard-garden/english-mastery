@@ -4,6 +4,8 @@ stage: stage-1
 type: exercise
 order: 11
 title: "Nghe: Luyện nghe tự giới thiệu (chuẩn bị Capstone)"
+parent: "Stage 1"
+nav_order: 11
 ---
 
 # Nghe: Luyện nghe tự giới thiệu

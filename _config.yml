@@ -1,9 +1,10 @@
 title: English Mastery
 description: Lộ trình tự học tiếng Anh A2 → B1+ theo mô hình stage–capstone
-theme: minima
+remote_theme: just-the-docs/just-the-docs
 markdown: kramdown
 
 plugins:
+  - jekyll-remote-theme
   - jekyll-relative-links
   - jekyll-optional-front-matter
   - jekyll-default-layout
@@ -13,14 +14,19 @@ relative_links:
   enabled: true
   collections: true
 
+# Just the Docs
+search_enabled: true
+heading_anchors: true
+color_scheme: light
+
 defaults:
   - scope:
       path: ""
     values:
-      layout: page
+      layout: default
 
 exclude:
   - "**/.omc"
   - "*.json"
   - "*.csv"
-  - docs/superpowers
+  - docs/

@@ -4,6 +4,8 @@ stage: stage-1
 type: video
 order: 8
 title: "Video: Từ vựng Sở thích — A2 High Beginner"
+parent: "Stage 1"
+nav_order: 8
 ---
 
 # Video: Từ vựng Sở thích (A2)

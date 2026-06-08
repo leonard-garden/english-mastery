@@ -4,6 +4,8 @@ stage: stage-1
 type: theory
 order: 1
 title: "Verb To Be: am / is / are"
+parent: "Stage 1"
+nav_order: 1
 ---
 
 # Verb To Be: am / is / are

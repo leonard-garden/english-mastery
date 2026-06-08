@@ -4,6 +4,8 @@ stage: stage-1
 type: capstone
 order: 13
 title: "Capstone Stage 1: Ngày đầu Onboarding"
+parent: "Stage 1"
+nav_order: 99
 ---
 
 # Capstone Stage 1: Ngày đầu Onboarding

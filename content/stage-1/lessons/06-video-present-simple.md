@@ -4,6 +4,8 @@ stage: stage-1
 type: video
 order: 6
 title: "Video: Hiện tại đơn — engVid"
+parent: "Stage 1"
+nav_order: 6
 ---
 
 # Video: Hiện tại đơn — engVid

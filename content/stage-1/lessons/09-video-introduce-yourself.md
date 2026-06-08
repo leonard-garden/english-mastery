@@ -4,6 +4,8 @@ stage: stage-1
 type: video
 order: 9
 title: "Video: Tự giới thiệu tại nơi làm việc — English with Lucy"
+parent: "Stage 1"
+nav_order: 9
 ---
 
 # Video: Tự giới thiệu tại nơi làm việc

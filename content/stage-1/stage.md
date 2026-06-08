@@ -1,10 +1,12 @@
 ---
 slug: stage-1
 order: 1
-title: "Làm quen & giới thiệu"
+title: "Stage 1"
 level: A2
 situation: "Ngày đầu onboarding, gặp đồng nghiệp mới"
 unlock_condition: null
+has_children: true
+nav_order: 2
 ---
 
 # Stage 1 — Làm quen & giới thiệu (A2)
